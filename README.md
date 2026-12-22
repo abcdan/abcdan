@@ -13,7 +13,6 @@ currently working @ plug&pay + huddle + IMU + LNGZL, building some great stuff +
 <br>🏥 https://medic.dev - Code review that shows its work.
 <br>🪷 https://meditate.rest - Free breath exercises
 <br>🎰 https://fibo.dev - Poker planning & retro's made simple!
-<br>🍕 https://notes.pizza - Your notes, your way.
 <hr>
 
 my current tooling is orca + claude + kilo + codex + grokbot + openbot + phpstorm + vscode + docker + orbstack
